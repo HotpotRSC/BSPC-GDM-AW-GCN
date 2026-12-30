@@ -1,0 +1,9 @@
+{
+  "connectivity_type": "ALLWITHNOISE1.00",
+
+  "window_length": 60,
+  "window_stride": [60, 10],
+
+  "n_chs": 16,
+  "sfreq": 256
+}

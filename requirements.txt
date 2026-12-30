@@ -1,0 +1,7 @@
+torch>=2.0
+torch-geometric
+numpy
+scipy
+scikit-learn
+tqdm
+mne-connectivity
